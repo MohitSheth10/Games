@@ -1,4 +1,4 @@
-# 🎮 Games
+# Games
 
 Three games made in Python:
 
