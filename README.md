@@ -16,4 +16,6 @@ You need Python 3. No extra libraries are needed (`turtle` comes with Python).
 
 ```bash
 python "Tic Tac Toe Final.py"
+python "Rock Paper Scissors Game.py"
+python random_guessing_game.py
 ```
